@@ -11,6 +11,8 @@ If you use our data or code, please cite our paper as follows:
 }
 ```
 
+To inspect an example, start with a passage and its correct answer in [data](data). Compare each proposed distractor with the original choices, check for duplicates and verify that none is another valid answer. The [generation code](distractor) is separate from the data.
+
 ## Distractor Generation: A New Task
 In the task of Distractor Generation (**DG**), we aim at generating reasonable `distractors` (wrong options) for multiple choices questions (MCQs) in reading comprehension.
 
